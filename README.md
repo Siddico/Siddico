@@ -1,55 +1,52 @@
-<article class="markdown-body entry-content container-lg f5" itemprop="text"><div class="markdown-heading" dir="auto"><h1 align="center" class="heading-element" dir="auto">Hi 👋, I'm Siddico</h1><a id="user-content-hi--im-Siddico" class="anchor" aria-label="Permalink: Hi 👋, I'm Siddico" href="#hi--im-Siddico"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<div class="markdown-heading" dir="auto"><h3 align="center" class="heading-element" dir="auto">Mobile app Developer with a knack for teaching other programming</h3><a id="user-content-mobile-app-developer-with-a-knack-for-teaching-other-programming" class="anchor" aria-label="Permalink: Mobile app Developer with a knack for teaching other programming" href="#mobile-app-developer-with-a-knack-for-teaching-other-programming"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-
-<ul dir="auto">
-<li>
-<p dir="auto">🌱 I’m currently learning <strong>FLUTTER Development</strong></p>
-</li>
-<li>
-<p dir="auto">💬 Ask me about <strong>anything</strong></p>
-</li>
-<li>
-<p dir="auto">📫 How to reach me <strong><a href="mailto:www.mohammedahmedmohammedsiddiq@gmail.com">www.mohammedahmedmohammedsiddiq@gmail.com</a></strong></p>
-</li>
-<li>
-<p dir="auto">⚡ Fun fact <strong>always learning</strong></p>
-</li>
-</ul>
-<div class="markdown-heading" dir="auto"><h3 align="left" class="heading-element" dir="auto">Connect with me:</h3><a id="user-content-connect-with-me" class="anchor" aria-label="Permalink: Connect with me:" href="#connect-with-me"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-<p align="left" dir="auto">
-<a href="https://www.linkedin.com/in/mohammedsiddico/" rel="nofollow">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohammed-ahmed-mohammed-siddiq" height="30" width="40" style="max-width: 100%;">
-</a>
-<a href="https://www.facebook.com/profile.php?id=100055403727178" rel="nofollow">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="tharwat samy" height="30" width="40" style="max-width: 100%;">
-</a>
-<a href="https://youtube.com/@siddico?si=JpRLUakrsQk55LK0" rel="nofollow">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="LightAcademy1" height="30" width="40" style="max-width: 100%;">
-</a>
-    <a href="https://wa.me/201227897361" target="_blank" rel="nofollow">
-    <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Chat on WhatsApp" height="30" width="40" style="max-width: 100%;">
-</a>
-</p><hr>
-<p align="left" dir="auto">
-    <a href="https://en.cppreference.com/w/" rel="nofollow">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" style="max-width: 100%;">
-    </a>
-    <a href="https://dart.dev" rel="nofollow">
-        <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="Dart" width="40" height="40" style="max-width: 100%;">
-    </a>
-    <a href="https://flutter.dev" rel="nofollow">
-        <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="40" height="40" style="max-width: 100%;">
-    </a>
-    <a href="https://git-scm.com/" rel="nofollow">
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" style="max-width: 100%;">
-    </a>
-    <a href="https://www.java.com" rel="nofollow">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40" style="max-width: 100%;">
-    </a>
-    <a href="https://www.python.org" rel="nofollow">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" style="max-width: 100%;">
-    </a>
-    <a href="https://en.wikipedia.org/wiki/Object-oriented_programming" rel="nofollow">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Object_oriented_programming.svg" alt="OOP" width="40" height="40" style="max-width: 100%;">
-    </a>
+<h1 align="center">Mohammed Siddiq</h1>
+<p align="center"><b>Flutter Developer</b> · Mobile apps, clean architecture, applied AI</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammedsiddico/">LinkedIn</a> ·
+  <a href="https://siddico.github.io/portfolio/">Portfolio</a> ·
+  <a href="mailto:mohammedasiddiqdev@gmail.com">mohammedasiddiqdev@gmail.com</a>
 </p>
+
+I build Flutter apps with clean architecture and care about simple UX, small app size and getting apps to the stores. Graduate of Beni Suef National University (Faculty of Computers, Information and AI, Medical Informatics, 2026). About two years of hands-on app building through projects, university work, training and team work. Flutter Head of the IEEE Student Branch at my university.
+
+## Tech
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-4F46E5)
+![BLoC](https://img.shields.io/badge/BLoC%2FCubit-0553B1)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+## Featured projects
+
+### BrainGuard (MidicaX): graduation project
+AI-assisted stroke and arrhythmia monitoring for patients and doctors. Flutter app (Riverpod, GoRouter, Firebase) with patient, doctor and wellness modules, QR pairing, chat, reports and push notifications. AI side: a LightGBM stroke-risk model on 17 symptom features, a 1D CNN that classifies PPG signals (AF, NSR, PAC), served with FastAPI and Docker. Team project; the Laravel backend is in a teammate's repository.
+`Flutter` `Riverpod` `Firebase` `Python` `LightGBM` `TensorFlow` `FastAPI` → [Stroke-Prediction](https://github.com/Siddico/Stroke-Prediction)
+
+### KSA CarFind: enterprise field operations app
+Flutter app for field vehicle plate verification and bank-portfolio plate sorting: live plate check, voice recording sessions, referral jobs with Excel/CSV import and export, maps and member tracking, certificate management with a PDF viewer, and multi-level admin roles. Built with Clean Architecture and BLoC/Cubit. Enterprise project with a private backend.
+`Flutter` `BLoC` `Dio` `SignalR` `Firebase` `Sentry` → [ksa-car-find](https://github.com/Siddico/ksa-car-find)
+
+### Hagz Malaab: sports venue booking
+Booking platform for sports venues in Egypt with player, venue-owner and admin sides: slot booking, receipt-based payment review, coupons, KYC review, subscriptions, charts and push notifications.
+`Flutter` `Riverpod` `Firebase` `GoRouter` → [hagz_malaab](https://github.com/Siddico/hagz_malaab)
+
+### Biscofa: coffee and dessert ordering
+Customer app and admin tools for a coffee and dessert brand: menu with sizes and add-ons, cart and checkout (delivery or pickup), online payment, QR orders, rewards, order tracking, and sales report export. Commercial project with a live backend.
+`Flutter` `Riverpod` `Dio` `Firebase Messaging` → [biscofa](https://github.com/Siddico/biscofa)
+
+### Event registration and check-in (IEEE)
+Team-built app for event registration with a guest sign-up wizard and an admin side with QR check-in and attendance history, Arabic and English.
+`Flutter` `Provider` `GoRouter` `QR scanning` → [ieee_time_event](https://github.com/Siddico/ieee_time_event)
+
+### Al Hayah (Test Life): my first app
+Shareholder management app for a hospital: admin and shareholder roles, shareholder records, offers and discounts, and complaints, on a Supabase backend. Built as a team project; the original repository is under a teammate's account.
+`Flutter` `Riverpod` `Supabase` → [testalhyah](https://github.com/Siddico/testalhyah)
+
+### Probably RAG: AI hackathon project
+A medical question-answering assistant over a cardiovascular research paper: PDF parsing, hybrid retrieval (BGE embeddings plus BM25), answers with citations from Cohere, refusal tests for off-topic questions and a logged evaluation (precision, citation accuracy, faithfulness). FastAPI backend with a React frontend.
+`Python` `FastAPI` `RAG` `Cohere` `React` → [deploy_day_5_ai_hackathon](https://github.com/Siddico/deploy_day_5_ai_hackathon)
+
+## Contact
+Open to Flutter / mobile developer roles (Egypt, Saudi Arabia and remote).
+[LinkedIn](https://www.linkedin.com/in/mohammedsiddico/) · mohammedasiddiqdev@gmail.com
